@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /guide/dl-
+
+Sitemap: https://annamuzova.org/sitemap.xml
